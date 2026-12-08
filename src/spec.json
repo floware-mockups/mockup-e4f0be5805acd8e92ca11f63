@@ -1,0 +1,301 @@
+{
+  "title": "Catalogo dei corsi di formazione",
+  "description": "Consultazione e gestione dei corsi interni, con dettagli su docenza, date e disponibilità dei posti.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "corsi-disponibili",
+      "title": "Corsi disponibili",
+      "description": "Esplora il catalogo e controlla le prossime edizioni.",
+      "metrics": [
+        {
+          "label": "Corsi attivi",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "74"
+        },
+        {
+          "label": "Prossime edizioni",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Corso",
+        "Categoria",
+        "Docente",
+        "Data inizio",
+        "Data fine",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Comunicazione chiara",
+          "Competenze trasversali",
+          "Lumo Verri",
+          "12/06/2026",
+          "13/06/2026",
+          "12"
+        ],
+        [
+          "Strumenti per i dati",
+          "Competenze digitali",
+          "Vela Neri",
+          "15/06/2026",
+          "16/06/2026",
+          "8"
+        ],
+        [
+          "Scrittura amministrativa",
+          "Competenze trasversali",
+          "Nubi Serra",
+          "18/06/2026",
+          "18/06/2026",
+          "10"
+        ],
+        [
+          "Gestione dei progetti",
+          "Organizzazione",
+          "Rivo Lenti",
+          "22/06/2026",
+          "23/06/2026",
+          "6"
+        ],
+        [
+          "Sicurezza delle informazioni",
+          "Competenze digitali",
+          "Mira Foschi",
+          "25/06/2026",
+          "25/06/2026",
+          "14"
+        ],
+        [
+          "Accoglienza allo sportello",
+          "Servizi",
+          "Timo Vela",
+          "29/06/2026",
+          "30/06/2026",
+          "9"
+        ],
+        [
+          "Uso efficiente delle risorse",
+          "Organizzazione",
+          "Leda Nubi",
+          "02/07/2026",
+          "02/07/2026",
+          "7"
+        ],
+        [
+          "Collaborazione nei gruppi",
+          "Competenze trasversali",
+          "Onda Lumo",
+          "06/07/2026",
+          "07/07/2026",
+          "8"
+        ]
+      ],
+      "form": [
+        "Corso",
+        "Categoria",
+        "Docente",
+        "Data inizio",
+        "Data fine",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "edizioni-in-programma",
+      "title": "Edizioni in programma",
+      "description": "Consulta le edizioni pianificate e i posti ancora liberi.",
+      "metrics": [
+        {
+          "label": "Edizioni pianificate",
+          "value": "8"
+        },
+        {
+          "label": "Posti assegnati",
+          "value": "91"
+        },
+        {
+          "label": "Edizioni al completo",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Edizione",
+        "Corso",
+        "Data inizio",
+        "Data fine",
+        "Sede",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "ED-2601",
+          "Comunicazione chiara",
+          "12/06/2026",
+          "13/06/2026",
+          "Aula Lume",
+          "12"
+        ],
+        [
+          "ED-2602",
+          "Strumenti per i dati",
+          "15/06/2026",
+          "16/06/2026",
+          "Aula Vela",
+          "8"
+        ],
+        [
+          "ED-2603",
+          "Scrittura amministrativa",
+          "18/06/2026",
+          "18/06/2026",
+          "Aula Nubi",
+          "10"
+        ],
+        [
+          "ED-2604",
+          "Gestione dei progetti",
+          "22/06/2026",
+          "23/06/2026",
+          "Aula Lume",
+          "6"
+        ],
+        [
+          "ED-2605",
+          "Sicurezza delle informazioni",
+          "25/06/2026",
+          "25/06/2026",
+          "Aula Vela",
+          "14"
+        ],
+        [
+          "ED-2606",
+          "Accoglienza allo sportello",
+          "29/06/2026",
+          "30/06/2026",
+          "Aula Nubi",
+          "9"
+        ],
+        [
+          "ED-2607",
+          "Uso efficiente delle risorse",
+          "02/07/2026",
+          "02/07/2026",
+          "Aula Lume",
+          "7"
+        ],
+        [
+          "ED-2608",
+          "Collaborazione nei gruppi",
+          "06/07/2026",
+          "07/07/2026",
+          "Aula Vela",
+          "8"
+        ]
+      ],
+      "form": [
+        "Edizione",
+        "Corso",
+        "Data inizio",
+        "Data fine",
+        "Sede",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "docenti",
+      "title": "Docenti",
+      "description": "Elenco dei docenti e dei corsi assegnati nel programma formativo.",
+      "metrics": [
+        {
+          "label": "Docenti coinvolti",
+          "value": "8"
+        },
+        {
+          "label": "Corsi assegnati",
+          "value": "8"
+        },
+        {
+          "label": "Categorie coperte",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Docente",
+        "Specializzazione",
+        "Corso assegnato",
+        "Edizioni previste",
+        "Prossima data"
+      ],
+      "rows": [
+        [
+          "Lumo Verri",
+          "Comunicazione",
+          "Comunicazione chiara",
+          "1",
+          "12/06/2026"
+        ],
+        [
+          "Vela Neri",
+          "Analisi dati",
+          "Strumenti per i dati",
+          "1",
+          "15/06/2026"
+        ],
+        [
+          "Nubi Serra",
+          "Scrittura",
+          "Scrittura amministrativa",
+          "1",
+          "18/06/2026"
+        ],
+        [
+          "Rivo Lenti",
+          "Progettazione",
+          "Gestione dei progetti",
+          "1",
+          "22/06/2026"
+        ],
+        [
+          "Mira Foschi",
+          "Sicurezza digitale",
+          "Sicurezza delle informazioni",
+          "1",
+          "25/06/2026"
+        ],
+        [
+          "Timo Vela",
+          "Servizi al pubblico",
+          "Accoglienza allo sportello",
+          "1",
+          "29/06/2026"
+        ],
+        [
+          "Leda Nubi",
+          "Sostenibilità",
+          "Uso efficiente delle risorse",
+          "1",
+          "02/07/2026"
+        ],
+        [
+          "Onda Lumo",
+          "Collaborazione",
+          "Collaborazione nei gruppi",
+          "1",
+          "06/07/2026"
+        ]
+      ],
+      "form": [
+        "Docente",
+        "Specializzazione",
+        "Corso assegnato",
+        "Edizioni previste",
+        "Prossima data"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
